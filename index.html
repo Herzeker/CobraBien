@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Estoy cobrando bien?</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>¿Estoy cobrando bien?</h1>
+
+    <p class="subtitle">
+        Descubre cuánto deberías cobrar por tu trabajo artesanal.
+    </p>
+
+    <div class="card">
+
+        <label>¿Qué estás vendiendo?</label>
+        <select id="tipo">
+            <option>Piñata</option>
+            <option>Tejido</option>
+            <option>Macramé</option>
+            <option>Joyería</option>
+            <option>Ramo</option>
+            <option>Otro</option>
+        </select>
+
+        <label>Materiales ($)</label>
+        <input type="number" id="materiales" min="0">
+
+        <label>Horas invertidas</label>
+        <input type="number" id="horas" min="0">
+
+        <label>¿Cuánto quieres ganar al mes? ($)</label>
+        <input type="number" id="metaMensual" min="0">
+
+        <label>¿Cuántas horas trabajas al mes?</label>
+        <input type="number" id="horasMes" value="160">
+
+        <label>Dificultad</label>
+        <select id="dificultad">
+            <option value="1">Fácil</option>
+            <option value="1.2">Media</option>
+            <option value="1.5">Difícil</option>
+            <option value="2">Experta</option>
+        </select>
+
+        <label>
+            <input type="checkbox" id="urgente">
+            Trabajo urgente
+        </label>
+
+        <button onclick="calcular()">
+            Calcular
+        </button>
+
+    </div>
+
+    <div id="resultado" class="resultado oculto">
+
+        <h2>Resultado</h2>
+
+        <div class="precio">
+            <span>Precio mínimo</span>
+            <strong id="precioMinimo">$0</strong>
+        </div>
+
+        <div class="precio recomendado">
+            <span>Precio recomendado</span>
+            <strong id="precioIdeal">$0</strong>
+        </div>
+
+        <div class="precio">
+            <span>Precio premium</span>
+            <strong id="precioPremium">$0</strong>
+        </div>
+
+        <p id="diagnostico"></p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
